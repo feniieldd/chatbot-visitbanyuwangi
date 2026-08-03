@@ -1,0 +1,5 @@
+export enum ErrorCode {
+  NOT_FOUND = "NOT_FOUND",
+  INVALID_PARAMS = "INVALID_PARAMS",
+  INTERNAL_ERROR = "INTERNAL_ERROR",
+}

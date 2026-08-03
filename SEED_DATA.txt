@@ -1,0 +1,428 @@
+================================================================================
+                    VISIT BANYUWANGI - DATABASE SEED DATA
+================================================================================
+
+This file contains all data that will be generated/inserted into the database
+when running: bun run db:seed
+
+Last Updated: 2025-02-16
+
+================================================================================
+1. DESTINATION CATEGORIES (4 items)
+================================================================================
+
+1. Pantai
+   - Description: Keindahan pantai di Banyuwangi dengan pasir putih dan ombak yang menakjubkan
+   - Image: /storage/categories/category-beach.jpg
+   - Slug: pantai
+
+2. Gunung
+   - Description: Destinasi pendakian dan pegunungan dengan pemandangan yang spektakuler
+   - Image: /storage/categories/category-nature.jpg
+   - Slug: gunung
+
+3. Air Terjun
+   - Description: Air terjun yang memukau dengan aliran air yang jernih dan segar
+   - Image: /storage/categories/category-nature.jpg
+   - Slug: air-terjun
+
+4. Budaya
+   - Description: Situs budaya dan sejarah yang memperkaya wawasan tentang Banyuwangi
+   - Image: /storage/categories/category-culture.jpg
+   - Slug: budaya
+
+================================================================================
+2. PACKAGE CATEGORIES (4 items)
+================================================================================
+
+1. Opentrip
+   - Description: Perjalanan gabungan dengan wisatawan lain untuk pengalaman yang lebih hemat
+   - Image: /storage/categories/open-trip.jpg
+   - Slug: opentrip
+
+2. Opentrip Private Trip One Day
+   - Description: Perjalanan private satu hari penuh menjelajahi keindahan Banyuwangi
+   - Image: /storage/categories/one-day-trip.jpg
+   - Slug: opentrip-private-trip-one-day
+
+3. Opentrip Private 2 Day 1 Night
+   - Description: Paket perjalanan private 2 hari 1 malam dengan pengalaman yang lebih lengkap
+   - Image: /storage/categories/2d1n-trip.jpg
+   - Slug: opentrip-private-2-day-1-night
+
+4. Opentrip Private 3 Day 2 Night
+   - Description: Paket perjalanan private 3 hari 2 malam untuk eksplorasi mendalam Banyuwangi
+   - Image: /storage/categories/3d2n-trip.jpg
+   - Slug: opentrip-private-3-day-2-night
+
+================================================================================
+3. ARTICLE CATEGORIES (5 items)
+================================================================================
+
+1. Travel Tips
+   - Slug: travel-tips
+
+2. Culture
+   - Slug: culture
+
+3. Nature
+   - Slug: nature
+
+4. Food
+   - Slug: food
+
+5. Events
+   - Slug: events
+
+================================================================================
+4. GALLERY CATEGORIES (4 items)
+================================================================================
+
+1. Alam
+   - Slug: alam
+
+2. Budaya
+   - Slug: budaya
+
+3. Kuliner
+   - Slug: kuliner
+
+4. Wisatawan
+   - Slug: wisatawan
+
+================================================================================
+5. DESTINATIONS (4 items)
+================================================================================
+
+1. Kawah Ijen
+   - Category: Gunung
+   - Location: Kecamatan Licin, Banyuwangi
+   - Description: Gunung berapi terkenal dengan fenomena blue fire yang memukau
+   - Image: /storage/general/hero-ijen.jpg
+   - Published: true
+   - Slug: kawah-ijen
+
+2. Pantai Pulau Merah
+   - Category: Pantai
+   - Location: Kecamatan Sumberagung, Banyuwangi
+   - Description: Pantai dengan pasir merah yang unik dan ombak yang menantang untuk berselancar
+   - Image: /storage/destinations/pulau-merah.jpg
+   - Published: true
+   - Slug: pantai-pulau-merah
+
+3. Taman Nasional Baluran
+   - Category: Budaya
+   - Location: Kecamatan Banyuputih, Banyuwangi
+   - Description: Africa van Java - savana luas dengan satwa liar yang menakjubkan
+   - Image: /storage/destinations/baluran.jpg
+   - Published: true
+   - Slug: taman-nasional-baluran
+
+4. Pantai Plengkung
+   - Category: Pantai
+   - Location: Taman Nasional Alas Purwo, Banyuwangi
+   - Description: Salah satu surfing spot terbaik di dunia dengan ombak legendaris
+   - Image: /storage/destinations/boom-beach.jpg
+   - Published: true
+   - Slug: pantai-plengkung
+
+================================================================================
+6. PACKAGES (21 items)
+================================================================================
+
+--- Opentrip (6 packages) ---
+
+1. DJAWATAN BALURAN With JEEP EXPERIENCE
+   - Category: Opentrip
+   - Duration: 1 Hari
+   - Price: Rp 450.000 (450000)
+   - Description: Explore Djawatan forest and Baluran savanna with Jeep experience
+   - Image: /storage/packages/opentrip/opentrip-djawatan-baluran.png
+   - Published: true
+   - Slug: djawatan-baluran-with-jeep-experience
+
+2. Opentrip Kawah Ijen Only
+   - Category: Opentrip
+   - Duration: 1 Hari
+   - Price: Rp 335.000 (335000)
+   - Description: Experience the famous blue fire at Kawah Ijen crater
+   - Image: /storage/packages/opentrip/opentrip-kawahijen.png
+   - Published: true
+   - Slug: opentrip-kawah-ijen-only
+
+3. Opentrip Kawah Ijen & Baluran
+   - Category: Opentrip
+   - Duration: 1 Hari
+   - Price: Rp 550.000 (550000)
+   - Description: Combined trip to Kawah Ijen blue fire and Baluran savanna
+   - Image: /storage/packages/opentrip/opentrip-kawahijen-baluran.png
+   - Published: true
+   - Slug: opentrip-kawah-ijen-baluran
+
+4. Opentrip Green Island Spott Wediireng
+   - Category: Opentrip
+   - Duration: 1 Hari
+   - Price: Rp 400.000 (400000)
+   - Description: Explore Green Island and Spott Wediireng
+   - Image: /storage/packages/opentrip/opentrip-greenisland-spott-wediireng.png
+   - Published: true
+   - Slug: opentrip-green-island-spott-wediireng
+
+5. Opentrip Menjangan & Tabuhan
+   - Category: Opentrip
+   - Duration: 1 Hari
+   - Price: Rp 295.000 (295000)
+   - Description: Snorkeling adventure at Menjangan and Tabuhan islands
+   - Image: /storage/packages/opentrip/opentrip-menjangan-tabuhan.png
+   - Published: true
+   - Slug: opentrip-menjangan-tabuhan
+
+6. Opentrip 3D2N
+   - Category: Opentrip
+   - Duration: 3 Hari 2 Malam
+   - Price: Rp 1.200.000 (1200000)
+   - Description: 3 days 2 nights complete Banyuwangi adventure
+   - Image: /storage/packages/opentrip/opentrip-3d2n.png
+   - Published: true
+   - Slug: opentrip-3d2n
+
+--- Opentrip Private Trip One Day (6 packages) ---
+
+7. Private Trip One Day A
+   - Category: Opentrip Private Trip One Day
+   - Duration: 1 Hari
+   - Price: Rp 750.000 (750000)
+   - Description: Private trip one day package A
+   - Image: /storage/packages/private-1d/oneday-trip-A.png
+   - Published: true
+   - Slug: private-trip-one-day-a
+
+8. Private Trip One Day B
+   - Category: Opentrip Private Trip One Day
+   - Duration: 1 Hari
+   - Price: Rp 850.000 (850000)
+   - Description: Private trip one day package B
+   - Image: /storage/packages/private-1d/oneday-trip-B.png
+   - Published: true
+   - Slug: private-trip-one-day-b
+
+9. Private Trip One Day C
+   - Category: Opentrip Private Trip One Day
+   - Duration: 1 Hari
+   - Price: Rp 900.000 (900000)
+   - Description: Private trip one day package C
+   - Image: /storage/packages/private-1d/oneday-trip-C.png
+   - Published: true
+   - Slug: private-trip-one-day-c
+
+10. Private Trip One Day D
+    - Category: Opentrip Private Trip One Day
+    - Duration: 1 Hari
+    - Price: Rp 800.000 (800000)
+    - Description: Private trip one day package D
+    - Image: /storage/packages/private-1d/oneday-trip-D.png
+    - Published: true
+    - Slug: private-trip-one-day-d
+
+11. Private Trip One Day E
+    - Category: Opentrip Private Trip One Day
+    - Duration: 1 Hari
+    - Price: Rp 700.000 (700000)
+    - Description: Private trip one day package E
+    - Image: /storage/packages/private-1d/oneday-trip-E.png
+    - Published: true
+    - Slug: private-trip-one-day-e
+
+12. Private Trip One Day F
+    - Category: Opentrip Private Trip One Day
+    - Duration: 1 Hari
+    - Price: Rp 650.000 (650000)
+    - Description: Private trip one day package F
+    - Image: /storage/packages/private-1d/oneday-trip-F.png
+    - Published: true
+    - Slug: private-trip-one-day-f
+
+--- Opentrip Private 2 Day 1 Night (6 packages) ---
+
+13. Private Trip 2D1N A
+    - Category: Opentrip Private 2 Day 1 Night
+    - Duration: 2 Hari 1 Malam
+    - Price: Rp 1.500.000 (1500000)
+    - Description: Private trip 2 days 1 night package A
+    - Image: /storage/packages/private-2d1n/privatetrip-2d1nA.png
+    - Published: true
+    - Slug: private-trip-2d1n-a
+
+14. Private Trip 2D1N B
+    - Category: Opentrip Private 2 Day 1 Night
+    - Duration: 2 Hari 1 Malam
+    - Price: Rp 1.600.000 (1600000)
+    - Description: Private trip 2 days 1 night package B
+    - Image: /storage/packages/private-2d1n/privatetrip-2d1nB.png
+    - Published: true
+    - Slug: private-trip-2d1n-b
+
+15. Private Trip 2D1N C
+    - Category: Opentrip Private 2 Day 1 Night
+    - Duration: 2 Hari 1 Malam
+    - Price: Rp 1.750.000 (1750000)
+    - Description: Private trip 2 days 1 night package C
+    - Image: /storage/packages/private-2d1n/privatetrip-2d1nC.png
+    - Published: true
+    - Slug: private-trip-2d1n-c
+
+16. Private Trip 2D1N D
+    - Category: Opentrip Private 2 Day 1 Night
+    - Duration: 2 Hari 1 Malam
+    - Price: Rp 1.400.000 (1400000)
+    - Description: Private trip 2 days 1 night package D
+    - Image: /storage/packages/private-2d1n/privatetrip-2d1nD.png
+    - Published: true
+    - Slug: private-trip-2d1n-d
+
+17. Private Trip 2D1N E
+    - Category: Opentrip Private 2 Day 1 Night
+    - Duration: 2 Hari 1 Malam
+    - Price: Rp 1.550.000 (1550000)
+    - Description: Private trip 2 days 1 night package E
+    - Image: /storage/packages/private-2d1n/privatetrip-2d1nE.png
+    - Published: true
+    - Slug: private-trip-2d1n-e
+
+18. Private Trip 2D1N F
+    - Category: Opentrip Private 2 Day 1 Night
+    - Duration: 2 Hari 1 Malam
+    - Price: Rp 1.300.000 (1300000)
+    - Description: Private trip 2 days 1 night package F
+    - Image: /storage/packages/private-2d1n/privatetrip-2d1nF.png
+    - Published: true
+    - Slug: private-trip-2d1n-f
+
+--- Opentrip Private 3 Day 2 Night (3 packages) ---
+
+19. Private Trip 3D2N A
+    - Category: Opentrip Private 3 Day 2 Night
+    - Duration: 3 Hari 2 Malam
+    - Price: Rp 2.200.000 (2200000)
+    - Description: Private trip 3 days 2 nights package A
+    - Image: /storage/packages/private-3d2n/private-trip-3d2nA.png
+    - Published: true
+    - Slug: private-trip-3d2n-a
+
+20. Private Trip 3D2N B
+    - Category: Opentrip Private 3 Day 2 Night
+    - Duration: 3 Hari 2 Malam
+    - Price: Rp 2.400.000 (2400000)
+    - Description: Private trip 3 days 2 nights package B
+    - Image: /storage/packages/private-3d2n/private-trip-3d2nB.png
+    - Published: true
+    - Slug: private-trip-3d2n-b
+
+21. Private Trip 3D2N C
+    - Category: Opentrip Private 3 Day 2 Night
+    - Duration: 3 Hari 2 Malam
+    - Price: Rp 2.000.000 (2000000)
+    - Description: Private trip 3 days 2 nights package C
+    - Image: /storage/packages/private-3d2n/private-trip-3d2nC.png
+    - Published: true
+    - Slug: private-trip-3d2n-c
+
+================================================================================
+7. ARTICLES (1 item)
+================================================================================
+
+1. Panduan Lengkap Menjelajahi Kawah Ijen
+   - Category: Travel Tips
+   - Author: Sarah Wijaya
+   - Read Time: 8 min
+   - Description: Semua yang perlu Anda ketahui sebelum mendaki gunung berapi terkenal di Banyuwangi
+   - Cover Image: /storage/general/hero-ijen.jpg
+   - Published: true
+   - Published At: 2024-01-15T08:00:00Z
+   - Slug: panduan-lengkap-menjelajahi-kawah-ijen
+
+================================================================================
+8. GALLERY ITEMS (2 items)
+================================================================================
+
+1. Blue Fire Kawah Ijen
+   - Category: Alam
+   - URL: /storage/general/hero-ijen.jpg
+   - Description: Fenomena api biru yang unik di kawah Ijen
+   - Order: 1
+
+2. Pantai Pulau Merah
+   - Category: Alam
+   - URL: /storage/destinations/pulau-merah.jpg
+   - Description: Pantai dengan pasir merah yang memukau
+   - Order: 2
+
+================================================================================
+9. ACTIVITY LOGS (1 item)
+================================================================================
+
+1. Published Destination: Kawah Ijen
+   - Action: published
+   - Entity Type: destination
+   - Entity Name: Kawah Ijen
+
+================================================================================
+SUMMARY
+================================================================================
+
+Total Records to be Created:
+- Destination Categories: 4
+- Package Categories: 4
+- Article Categories: 5
+- Gallery Categories: 4
+- Destinations: 4
+- Packages: 21
+- Articles: 1
+- Gallery Items: 2
+- Activity Logs: 1
+
+TOTAL: 46 records
+
+================================================================================
+IMAGE STORAGE STRUCTURE
+================================================================================
+
+packages/
+├── opentrip/
+│   ├── opentrip-3d2n.png
+│   ├── opentrip-djawatan-baluran.png
+│   ├── opentrip-greenisland-spott-wediireng.png
+│   ├── opentrip-kawahijen-baluran.png
+│   ├── opentrip-kawahijen.png
+│   └── opentrip-menjangan-tabuhan.png
+├── private-1d/
+│   ├── oneday-trip-A.png
+│   ├── oneday-trip-B.png
+│   ├── oneday-trip-C.png
+│   ├── oneday-trip-D.png
+│   ├── oneday-trip-E.png
+│   └── oneday-trip-F.png
+├── private-2d1n/
+│   ├── privatetrip-2d1nA.png
+│   ├── privatetrip-2d1nB.png
+│   ├── privatetrip-2d1nC.png
+│   ├── privatetrip-2d1nD.png
+│   ├── privatetrip-2d1nE.png
+│   └── privatetrip-2d1nF.png
+└── private-3d2n/
+    ├── private-trip-3d2nA.png
+    ├── private-trip-3d2nB.png
+    └── private-trip-3d2nC.png
+
+================================================================================
+NOTES
+================================================================================
+
+1. All slugs are auto-generated using the slug generator service (lib/slug.ts)
+2. If a slug already exists, a number suffix will be appended (e.g., kawah-ijen-2)
+3. Categories use upsert operation - existing categories won't be duplicated
+4. Destinations, packages, articles, gallery items, and activity logs will skip
+   seeding if data already exists (to avoid duplicates)
+5. To reseed these items, delete existing data first
+
+================================================================================
